@@ -1,0 +1,30 @@
+[
+    {
+        "codigo": "0001",
+        "nombre": "Hotdog",
+        "precio": 4.0,
+        "categoria": "Comida Rapida",
+        "stock": 2
+    },
+    {
+        "codigo": "0002",
+        "nombre": "Ceviche",
+        "precio": 10.5,
+        "categoria": "Plato Fuerte",
+        "stock": 18
+    },
+    {
+        "codigo": "001",
+        "nombre": "Hotdog",
+        "precio": 4.5,
+        "categoria": "Comida Rapida",
+        "stock": 15
+    },
+    {
+        "codigo": "002",
+        "nombre": "Ceviche Mixto",
+        "precio": 25.0,
+        "categoria": "Plato Fuerte",
+        "stock": 33
+    }
+]

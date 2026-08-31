@@ -1,0 +1,32 @@
+[
+    {
+        "usuario_id": "3254789564",
+        "producto_codigo": "0001",
+        "cantidad": 2
+    },
+    {
+        "usuario_id": "1245789565",
+        "producto_codigo": "0002",
+        "cantidad": 1
+    },
+    {
+        "usuario_id": "4565852136",
+        "producto_codigo": "001",
+        "cantidad": 4
+    },
+    {
+        "usuario_id": "9586423595",
+        "producto_codigo": "002",
+        "cantidad": 2
+    },
+    {
+        "usuario_id": "3254789564",
+        "producto_codigo": "0002",
+        "cantidad": 2
+    },
+    {
+        "usuario_id": "1245789565",
+        "producto_codigo": "0001",
+        "cantidad": 1
+    }
+]
